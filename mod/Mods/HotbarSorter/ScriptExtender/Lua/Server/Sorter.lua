@@ -97,11 +97,11 @@ function Sorter.Sort(game, uuid, options, dryRun)
         end
     end
 
-    if not dryRun then
+    -- A sort that moves nothing keeps the older backup, so Undo still returns to the layout before
+    -- the first sort.
+    if not dryRun and report.moved > 0 then
         Sorter.backups[uuid] = backup
-        if report.moved > 0 then
-            report.replicated = replicate(entity)
-        end
+        report.replicated = replicate(entity)
     end
     return report
 end

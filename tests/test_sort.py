@@ -240,3 +240,20 @@ def test_console_sorts_the_host_without_client_control(mod, hotbar):
     mod.require("Server/Init.lua")
     mod.g.COMMANDS["hbsort"](None, "current")
     assert mod.printed()[-1] == "[HotbarSorter] Sorted Tav."
+
+
+def test_undo_after_sorting_twice_restores_the_original(mod, server):
+    before = snapshot(server)
+    request(mod, "sort_current")
+    second = request(mod, "sort_current")
+    assert second.Message == "Already sorted."
+    assert request(mod, "undo").Ok
+    assert snapshot(server) == before
+
+
+def test_sort_all_after_sort_current_keeps_undo_for_the_original(mod, server):
+    before = snapshot(server)
+    request(mod, "sort_current")
+    request(mod, "sort_all")
+    request(mod, "undo")
+    assert snapshot(server) == before

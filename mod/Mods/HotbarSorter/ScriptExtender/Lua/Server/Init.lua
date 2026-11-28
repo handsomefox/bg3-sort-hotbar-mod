@@ -15,17 +15,21 @@ local function log(fmt, ...)
     Ext.Utils.Print(PREFIX .. string.format(fmt, ...))
 end
 
--- The characters sorted by each user's last click, for Undo. Keyed by user ID ("host" for console).
+-- The characters each user's sorts moved since their last Undo. Keyed by user ID ("host" for console).
 local lastBatch = {}
 
+-- Returns the characters sorted, the ones whose slots moved, the failures, and whether every
+-- replicate call went through.
 local function sortList(uuids, options)
-    local sorted, moved, failed = {}, 0, {}
+    local sorted, moved, failed = {}, {}, {}
     local replicated = true
     for _, uuid in ipairs(uuids) do
         local ok, report = pcall(Sorter.Sort, Game, uuid, options)
         if ok and report.ok then
             sorted[#sorted + 1] = uuid
-            moved = moved + report.moved
+            if report.moved > 0 then
+                moved[#moved + 1] = uuid
+            end
             if report.replicated == false then
                 replicated = false
             end
@@ -40,9 +44,27 @@ local function sortList(uuids, options)
     return sorted, moved, failed, replicated
 end
 
-local function describe(sorted, failed)
+-- Adds the characters a sort moved to the user's undo batch. Each character's backup holds its
+-- layout from before its latest sort that moved something, so Undo restores all of them.
+local function remember(key, moved)
+    local batch = lastBatch[key] or {}
+    local seen = {}
+    for _, uuid in ipairs(batch) do
+        seen[uuid] = true
+    end
+    for _, uuid in ipairs(moved) do
+        if not seen[uuid] then
+            batch[#batch + 1] = uuid
+        end
+    end
+    lastBatch[key] = batch
+end
+
+local function describe(sorted, moved, failed)
     local text
-    if #sorted == 1 then
+    if #sorted > 0 and #moved == 0 then
+        text = "Already sorted."
+    elseif #sorted == 1 then
         local entity = Ext.Entity.Get(sorted[1])
         text = "Sorted " .. Game.CharacterName(entity, sorted[1]) .. "."
     else
@@ -94,11 +116,9 @@ function Server.Handle(action, userId, options)
         return { Ok = false, Message = "No character to sort." }
     end
 
-    local sorted, _, failed, replicated = sortList(uuids, options)
-    if #sorted > 0 then
-        lastBatch[key] = sorted
-    end
-    local message = describe(sorted, failed)
+    local sorted, moved, failed, replicated = sortList(uuids, options)
+    remember(key, moved)
+    local message = describe(sorted, moved, failed)
     if not replicated then
         message = message .. " Save and reload if the hotbar looks unchanged."
     end
