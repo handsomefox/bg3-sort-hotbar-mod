@@ -15,7 +15,7 @@ You need:
 
 To install with [BG3 Mod Manager](https://github.com/LaughingLeader/BG3ModManager):
 
-1. Download `HotbarSorter-v<version>.zip` from the [releases page](../../releases).
+1. Download `HotbarSorter-v<version>.zip` from [Nexus Mods](https://www.nexusmods.com/baldursgate3/mods/27039) or the [releases page](../../releases).
 2. In BG3 Mod Manager, select **File** > **Import Mod**, and choose the zip.
 3. Drag **Hotbar Sorter** into the active mods, below Mod Configuration Menu.
 4. Select **Save Load Order to File**, then **Export Order to Game**.
