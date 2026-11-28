@@ -34,11 +34,11 @@ Each fact below was checked against a source. Keep the source in mind when a gam
 - **Net handlers receive a peer ID.** `Characters.UserId` turns it into a user ID as MCM does. The conversion leaves a user ID unchanged.
 - **Common actions** are the game's `CommonPlayerActions` spell set (`Shared.pak`, `SpellSet.txt`). They arrive with `SourceType` `SpellSet`.
 
-Not yet confirmed in the game: whether `Replicate("HotbarContainer")` updates the hotbar right away. The sort message tells the player to save and reload when it does not.
+Not yet confirmed in the game: whether `Replicate("HotbarContainer")` updates the hotbar right away, and whether the peer-to-user conversion matches this Script Extender build. If **Sort current character** answers "No character to sort." while `!hbsort current` works, check the conversion first. The sort message tells the player to save and reload when it does not.
 
 ## Versions
 
-- Script Extender: built against [Norbyte/bg3se](https://github.com/Norbyte/bg3se) commit `0beeda86d9dd594ec2246bf62aca5f6154ca087b` (2026-11-25), and tested in WSL with SE v33. `Config.json` requires v33, the same as MCM.
+- Script Extender: built against [Norbyte/bg3se](https://github.com/Norbyte/bg3se) commit `0beeda86d9dd594ec2246bf62aca5f6154ca087b` (2026-11-25). The user's game runs SE v33. `Config.json` requires v33, the same as MCM.
 - Mod Configuration Menu: 1.43. `meta.lsx` declares it as a dependency with that `Version64`.
 - LSLib 1.20.4, StyLua 2.6.0, and selene 0.32.0 are pinned by SHA-256 in `scripts/install-tools.sh`.
 
