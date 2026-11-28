@@ -1,0 +1,12 @@
+# Handoff material and personal game data.
+/artifacts/
+/artifacts.zip
+
+# Read-only references: bg3se, other mods, and files extracted from the game (see AGENTS.md).
+/ref/
+
+# Build output and project-local tools.
+/dist/
+/.tools/
+/.venv/
+__pycache__/

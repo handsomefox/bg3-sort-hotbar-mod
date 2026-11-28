@@ -1,0 +1,7 @@
+{
+    "RequiredVersion": 33,
+    "ModTable": "HotbarSorter",
+    "FeatureFlags": [
+        "Lua"
+    ]
+}

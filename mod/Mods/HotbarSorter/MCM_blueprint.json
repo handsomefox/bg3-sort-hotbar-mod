@@ -1,0 +1,140 @@
+{
+    "SchemaVersion": 1,
+    "ModName": "Hotbar Sorter",
+    "Tabs": [
+        {
+            "TabId": "sorting",
+            "TabName": "Sorting",
+            "Sections": [
+                {
+                    "SectionId": "sort",
+                    "SectionName": "Sort",
+                    "Settings": [
+                        {
+                            "Id": "sort_current",
+                            "Name": "Sort current character",
+                            "Type": "event_button",
+                            "Description": "Sorts the hotbar of the character you control.",
+                            "Options": {
+                                "Cooldown": 1
+                            }
+                        },
+                        {
+                            "Id": "sort_all",
+                            "Name": "Sort all characters",
+                            "Type": "event_button",
+                            "Description": "Sorts the hotbars of the whole party and, unless turned off below, the companions and hirelings in camp.",
+                            "Options": {
+                                "Cooldown": 1
+                            }
+                        },
+                        {
+                            "Id": "undo_sort",
+                            "Name": "Undo last sort",
+                            "Type": "event_button",
+                            "Description": "Puts back the slots your last sort changed. Works until you load a save or quit.",
+                            "Options": {
+                                "Cooldown": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "SectionId": "layout",
+                    "SectionName": "Layout",
+                    "Settings": [
+                        {
+                            "Id": "rows",
+                            "Name": "Hotbar rows",
+                            "Type": "enum",
+                            "Default": "Auto",
+                            "Description": "Auto reads each character's row count from the game. Pick a number if the sorted hotbar looks shifted.",
+                            "Options": {
+                                "Choices": [
+                                    "Auto",
+                                    "2 rows",
+                                    "3 rows",
+                                    "4 rows"
+                                ]
+                            }
+                        },
+                        {
+                            "Id": "group_spacing",
+                            "Name": "Group spacing",
+                            "Type": "enum",
+                            "Default": "Start each group on a new column",
+                            "Description": "New columns keep groups such as cantrips and each spell level apart while the bar has room. Packing leaves no gaps.",
+                            "Options": {
+                                "Choices": [
+                                    "Start each group on a new column",
+                                    "Pack groups together"
+                                ]
+                            }
+                        },
+                        {
+                            "Id": "multiclass_spells",
+                            "Name": "Multiclass spells",
+                            "Type": "enum",
+                            "Default": "By spell level",
+                            "Description": "How to order the spells of a character with more than one class: all classes together by spell level, or each class in turn.",
+                            "Options": {
+                                "Choices": [
+                                    "By spell level",
+                                    "By class, then spell level"
+                                ]
+                            }
+                        }
+                    ]
+                },
+                {
+                    "SectionId": "scope",
+                    "SectionName": "What to sort",
+                    "Settings": [
+                        {
+                            "Id": "include_camp",
+                            "Name": "Include camp companions",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "Sort all characters also sorts recruited companions and hirelings who are in camp."
+                        },
+                        {
+                            "Id": "sort_common_bar",
+                            "Name": "Common bar",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "Attacks, weapon actions, common actions, racial actions and items."
+                        },
+                        {
+                            "Id": "sort_class_bar",
+                            "Name": "Class bar",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "Class actions, cantrips and spells."
+                        },
+                        {
+                            "Id": "sort_items_bar",
+                            "Name": "Items bar",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "Potions, elixirs, coatings, scrolls, grenades and arrows."
+                        },
+                        {
+                            "Id": "sort_passives_bar",
+                            "Name": "Passives bar",
+                            "Type": "checkbox",
+                            "Default": true,
+                            "Description": "Toggled passives such as Non-Lethal Attacks and Metamagic."
+                        },
+                        {
+                            "Id": "sort_custom_bar",
+                            "Name": "Custom bar",
+                            "Type": "checkbox",
+                            "Default": false,
+                            "Description": "Off by default: the custom bar holds your own arrangement."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
