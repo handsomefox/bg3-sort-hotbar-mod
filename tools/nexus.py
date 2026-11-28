@@ -6,6 +6,7 @@ printed. Nexus has no API to create a mod page, so the page must exist first.
 Usage:
   uv run python tools/nexus.py check                  show the mod page the API sees
   uv run python tools/nexus.py upload [--version X]   upload dist/HotbarSorter-v<version>.zip as the main file
+  uv run python tools/nexus.py changelog [--version X]  post that version's CHANGELOG.md section
 """
 
 from __future__ import annotations
@@ -15,6 +16,7 @@ import base64
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -138,15 +140,45 @@ def upload(version: str) -> None:
     print(f"created mod file: {json.dumps(created)}")
 
 
+def changelog_lines(version: str) -> list[str]:
+    """The CHANGELOG.md bullets for a version, as plain text: Nexus shows changelog entries unformatted."""
+    text = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    match = re.search(rf"^## {re.escape(version)}\n(.*?)(?=^## |\Z)", text, re.MULTILINE | re.DOTALL)
+    if not match:
+        sys.exit(f"error: CHANGELOG.md has no section for {version}")
+    lines = []
+    for line in match.group(1).splitlines():
+        if line.startswith("- "):
+            lines.append(re.sub(r"\*\*|`", "", line[2:]).strip())
+    if not lines:
+        sys.exit(f"error: CHANGELOG.md has no entries for {version}")
+    return lines
+
+
+def post_changelog(version: str) -> None:
+    key = api_key()
+    mod = get_mod(key)
+    existing = request("GET", f"{API}/mods/{mod['id']}/changelogs", key=key).get("data") or []
+    if any(entry.get("version") == version for entry in existing):
+        print(f"the changelog for {version} is already on Nexus")
+        return
+    body = {"version": version, "changelog": "\n".join(changelog_lines(version))}
+    created = request("POST", f"{API}/mods/{mod['id']}/changelogs", body, key=key)["data"]
+    print(f"posted the changelog for {created.get('version')}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("command", choices=["check", "upload"])
+    parser.add_argument("command", choices=["check", "upload", "changelog"])
     parser.add_argument("--version", default=None, help="release version (default: the meta.lsx version)")
     args = parser.parse_args()
+    version = args.version or pack.version()
     if args.command == "check":
         check()
+    elif args.command == "changelog":
+        post_changelog(version)
     else:
-        upload(args.version or pack.version())
+        upload(version)
 
 
 if __name__ == "__main__":
