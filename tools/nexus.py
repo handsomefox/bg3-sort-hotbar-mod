@@ -5,7 +5,8 @@ printed. Nexus has no API to create a mod page, so the page must exist first.
 
 Usage:
   uv run python tools/nexus.py check                  show the mod page the API sees
-  uv run python tools/nexus.py upload [--version X]   upload dist/HotbarSorter-v<version>.zip as the main file
+  uv run python tools/nexus.py upload [--version X]   upload dist/HotbarSorter-v<version>.zip as the main file,
+                                                      or as its new version when the file exists
   uv run python tools/nexus.py changelog [--version X]  post that version's CHANGELOG.md section
 """
 
@@ -120,24 +121,27 @@ def upload(version: str) -> None:
     else:
         sys.exit(f"error: upload {upload_id} did not become available (last state: {state})")
 
-    created = request(
-        "POST",
-        f"{API}/mod-files",
-        {
-            "upload_id": upload_id,
-            "mod_id": mod["id"],
-            "name": FILE_NAME,
-            "version": version,
-            "description": FILE_DESCRIPTION,
-            "file_category": "main",
-            "primary_mod_manager_download": True,
-            "allow_mod_manager_download": True,
-            "show_requirements_pop_up": True,
-            "update_mod_version": True,
-        },
-        key=key,
-    )["data"]
-    print(f"created mod file: {json.dumps(created)}")
+    fields = {
+        "upload_id": upload_id,
+        "name": FILE_NAME,
+        "version": version,
+        "description": FILE_DESCRIPTION,
+        "file_category": "main",
+        "primary_mod_manager_download": True,
+        "allow_mod_manager_download": True,
+        "show_requirements_pop_up": True,
+        "update_mod_version": True,
+    }
+    files = request("GET", f"{API}/mods/{mod['id']}/files", key=key)["data"].get("mod_files") or []
+    existing = next((f for f in files if f.get("name") == FILE_NAME and f.get("is_active")), None)
+    if existing:
+        # A new version of the same file keeps one download entry and moves the old version to the archive.
+        fields["archive_existing_file"] = True
+        created = request("POST", f"{API}/mod-files/{existing['id']}/versions", fields, key=key)["data"]
+        print(f"added version {version} to mod file {existing['id']}: {json.dumps(created)}")
+    else:
+        created = request("POST", f"{API}/mod-files", fields | {"mod_id": mod["id"]}, key=key)["data"]
+        print(f"created mod file: {json.dumps(created)}")
 
 
 def changelog_lines(version: str) -> list[str]:
