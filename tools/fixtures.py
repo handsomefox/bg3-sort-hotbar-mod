@@ -4,9 +4,11 @@ Writes:
   tests/fixtures/stats.json    resolved stats for the spells, passives and items the tests use
   tests/fixtures/loca.json     English text for those stats' display names
   tests/fixtures/classes.json  every class and subclass description: Name and ParentGuid
-  tests/fixtures/hotbar.json   the keyboard and controller bars of a real hotbar dump, trimmed
+  tests/fixtures/hotbar.json   the keyboard and controller bars of a hotbar dump, trimmed (only with --dump)
 
-Usage: uv run python tools/fixtures.py [--dump artifacts/user-provided/hotbar-dump-host-char.json]
+Usage: uv run python tools/fixtures.py [--dump <HotbarContainer dump as JSON>]
+
+Without --dump, the committed hotbar.json stays and only its spell and passive names are read.
 """
 
 from __future__ import annotations
@@ -177,15 +179,20 @@ def load_classes() -> dict[str, dict]:
 
 def trim_dump(dump: dict) -> dict:
     bars = []
+    items: dict[str, str] = {}
     for bar in dump["Containers"]["DefaultBarContainer"]:
         elements = []
         for el in bar["Elements"]:
+            # Entity handles come from one save. Keep only which slots hold the same item.
+            item = el.get("Item")
+            if item is not None:
+                item = items.setdefault(str(item), f"item-{len(items) + 1}")
             spell = el.get("SpellId") or {}
             elements.append(
                 {
                     "Slot": el["Slot"],
                     "Passive": el.get("Passive") or "",
-                    "Item": el.get("Item"),
+                    "Item": item,
                     "SpellId": {
                         "Prototype": spell.get("Prototype") or "",
                         "SourceType": spell.get("SourceType") or "",
@@ -213,11 +220,14 @@ def write(name: str, data) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--dump", type=Path, default=ROOT / "artifacts/user-provided/hotbar-dump-host-char.json")
+    parser.add_argument("--dump", type=Path, help="a HotbarContainer dump to replace tests/fixtures/hotbar.json")
     args = parser.parse_args()
 
     OUT.mkdir(parents=True, exist_ok=True)
-    hotbar = trim_dump(json.loads(args.dump.read_text(encoding="utf-8")))
+    if args.dump:
+        hotbar = trim_dump(json.loads(args.dump.read_text(encoding="utf-8")))
+    else:
+        hotbar = json.loads((OUT / "hotbar.json").read_text(encoding="utf-8"))
     names = set(EXTRA)
     for bar in hotbar["Containers"]["DefaultBarContainer"]:
         for el in bar["Elements"]:
@@ -243,7 +253,8 @@ def main() -> None:
     write("stats.json", exported)
     write("loca.json", loca)
     write("classes.json", load_classes())
-    write("hotbar.json", hotbar)
+    if args.dump:
+        write("hotbar.json", hotbar)
 
 
 if __name__ == "__main__":

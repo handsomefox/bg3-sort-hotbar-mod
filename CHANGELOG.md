@@ -8,4 +8,3 @@
 - Orders slots from the game's data: weapon attacks, weapon actions, common actions, class actions grouped by class and by the resource they spend, cantrips, spells by level and intent, racial actions, Illithid powers, feats, equipment, temporary actions, toggles, and items by kind and rarity.
 - Lays groups out on the hotbar grid so that each starts a new column while there is room, at any row count. Works with Better Hotbar 2.
 - Adds the `!hbsort` console command: `preview`, `current`, `all`, and `undo`.
-- Not yet tested in the game.

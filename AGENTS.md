@@ -34,11 +34,11 @@ Each fact below was checked against a source. Keep the source in mind when a gam
 - **Net handlers receive a peer ID.** `Characters.UserId` turns it into a user ID as MCM does. The conversion leaves a user ID unchanged.
 - **Common actions** are the game's `CommonPlayerActions` spell set (`Shared.pak`, `SpellSet.txt`). They arrive with `SourceType` `SpellSet`.
 
-Not yet confirmed in the game: whether `Replicate("HotbarContainer")` updates the hotbar right away, and whether the peer-to-user conversion matches this Script Extender build. If **Sort current character** answers "No character to sort." while `!hbsort current` works, check the conversion first. The sort message tells the player to save and reload when it does not.
+The buttons work in the game with Script Extender v33 and MCM 1.43. If **Sort current character** ever answers "No character to sort." while `!hbsort current` works, check the peer-to-user conversion first. If a sorted hotbar does not change until a reload, check the `Replicate("HotbarContainer")` call.
 
 ## Versions
 
-- Script Extender: built against [Norbyte/bg3se](https://github.com/Norbyte/bg3se) commit `0beeda86d9dd594ec2246bf62aca5f6154ca087b` (2026-11-25). The user's game runs SE v33. `Config.json` requires v33, the same as MCM.
+- Script Extender: built against [Norbyte/bg3se](https://github.com/Norbyte/bg3se) commit `0beeda86d9dd594ec2246bf62aca5f6154ca087b` (2026-11-25), and tested in the game with SE v33. `Config.json` requires v33, the same as MCM.
 - Mod Configuration Menu: 1.43. `meta.lsx` declares it as a dependency with that `Version64`.
 - LSLib 1.20.4, StyLua 2.6.0, and selene 0.32.0 are pinned by SHA-256 in `scripts/install-tools.sh`.
 
@@ -56,7 +56,7 @@ Not yet confirmed in the game: whether `Replicate("HotbarContainer")` updates th
 - `stats.json`: resolved stats for every spell, passive, and item the tests use. Add a name to `EXTRA` in `tools/fixtures.py` to add it.
 - `loca.json`: English names for those stats.
 - `classes.json`: every class and subclass description.
-- `hotbar.json`: the keyboard and controller bars from `artifacts/user-provided/hotbar-dump-host-char.json`, trimmed to the fields the mod reads.
+- `hotbar.json`: the keyboard and controller bars of a real Sorcerer and Warlock multiclass, trimmed to the fields the mod reads. Item handles are replaced with placeholders. To replace it, dump a hotbar in the server console with `_D(Ext.Entity.Get(Osi.GetHostCharacter()).HotbarContainer)`, save the output as JSON, and pass it to `tools/fixtures.py --dump`.
 
 Regenerate them with `make fixtures`. It needs `ref/game/`, which you fill by copying files from the game and extracting them (see the next section).
 
