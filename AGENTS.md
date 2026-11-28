@@ -13,7 +13,7 @@ Hotbar Sorter is a Baldur's Gate 3 Script Extender mod. The [README](README.md) 
 
 The client only asks. The server sorts:
 
-- `Client/Init.lua` registers the MCM event buttons. MCM runs event-button callbacks only on the client, so each click sends `{ Action = ... }` over the `HotbarSorterRequest` net channel (`Shared/Net.lua`) and shows the reply with `MCM.EventButton.ShowFeedback`.
+- `Client/Init.lua` registers the MCM event buttons and hotkeys from one `ACTIONS` table. MCM runs their callbacks only on the client, so each click or key press sends `{ Action = ... }` over the `HotbarSorterRequest` net channel (`Shared/Net.lua`). A button shows the reply with `MCM.EventButton.ShowFeedback`. A hotkey shows it in a short `NotificationManager` notification, which MCM injects like the `MCM` table. The hotkeys are `keybinding_v2` settings with an empty `Key`, so they start unbound.
 - `Server/Init.lua` answers the channel and the `!hbsort` console command. It reads the settings with `MCM.Get` through `Shared/Settings.lua`, which falls back to the defaults without MCM. It finds characters with `Server/Characters.lua` and sorts them with `Server/Sorter.lua`.
 - `Server/Sorter.lua` sorts the active hotbar container of one character. It plans each keyboard bar (`Controller == 0`) whose index is turned on, writes the new `Slot` values, keeps the old ones for Undo, and calls `entity:Replicate("HotbarContainer")`.
 - `Shared/Plan.lua` plans one bar. `Shared/Classify.lua` gives every slot a group `(major, sub)` and sort keys. `Shared/Layout.lua` turns the sorted groups into slots. These three modules change nothing, and the tests cover them in depth.
@@ -78,13 +78,14 @@ Copy a package into `/tmp` first, then extract the copy with `lslib.read_package
 
 ## Test in the game
 
-CI cannot run the game. After a change to sorting or to the net channel, ask the user to check these with a manual save loaded:
+CI cannot run the game. After a change to sorting, the net channel, or the hotkeys, check these in the game with a manual save loaded:
 
 1. **Sort current character** sorts the controlled character, and the hotbar updates without a reload.
 2. **Sort all characters** sorts the party and a companion in camp.
 3. **Undo last sort** restores the previous layout.
 4. The layout lines up at 2, 3, and 4 rows, with and without Better Hotbar 2.
-5. `!hbsort preview` in the server console prints the plan and changes nothing.
+5. Each hotkey, once bound in MCM, runs its action and shows a notification.
+6. `!hbsort preview` in the server console prints the plan and changes nothing.
 
 ## Release
 

@@ -76,8 +76,10 @@ def test_blueprint_matches_settings(mod):
     assert [o.bars[i] for i in range(5)] == [d.bars[i] for i in range(5)]
 
 
-def test_client_buttons_exist_in_blueprint():
+def test_client_buttons_and_hotkeys_exist_in_blueprint():
     client = (LUA_ROOT / "Client" / "Init.lua").read_text(encoding="utf-8")
-    buttons = set(re.findall(r'id = "([a-z_]+)"', client))
     defined = blueprint_settings()
+    buttons = set(re.findall(r'button = "([a-z_]+)"', client))
+    hotkeys = set(re.findall(r'hotkey = "([a-z_]+)"', client))
     assert buttons == {k for k, v in defined.items() if v["Type"] == "event_button"}
+    assert hotkeys == {k for k, v in defined.items() if v["Type"] == "keybinding_v2"}

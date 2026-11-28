@@ -40,6 +40,69 @@
                     ]
                 },
                 {
+                    "SectionId": "hotkeys",
+                    "SectionName": "Hotkeys",
+                    "Settings": [
+                        {
+                            "Id": "sort_current_hotkey",
+                            "Name": "Sort current character",
+                            "Type": "keybinding_v2",
+                            "Default": {
+                                "Keyboard": {
+                                    "Key": "",
+                                    "ModifierKeys": []
+                                }
+                            },
+                            "Description": "Unbound by default. Shows the result in a short notification.",
+                            "Options": {
+                                "ShouldTriggerOnRepeat": false,
+                                "ShouldTriggerOnKeyUp": false,
+                                "ShouldTriggerOnKeyDown": true,
+                                "PreventAction": false,
+                                "AllowConflict": false
+                            }
+                        },
+                        {
+                            "Id": "sort_all_hotkey",
+                            "Name": "Sort all characters",
+                            "Type": "keybinding_v2",
+                            "Default": {
+                                "Keyboard": {
+                                    "Key": "",
+                                    "ModifierKeys": []
+                                }
+                            },
+                            "Description": "Unbound by default. Shows the result in a short notification.",
+                            "Options": {
+                                "ShouldTriggerOnRepeat": false,
+                                "ShouldTriggerOnKeyUp": false,
+                                "ShouldTriggerOnKeyDown": true,
+                                "PreventAction": false,
+                                "AllowConflict": false
+                            }
+                        },
+                        {
+                            "Id": "undo_sort_hotkey",
+                            "Name": "Undo last sort",
+                            "Type": "keybinding_v2",
+                            "Default": {
+                                "Keyboard": {
+                                    "Key": "",
+                                    "ModifierKeys": []
+                                }
+                            },
+                            "Description": "Unbound by default. Shows the result in a short notification.",
+                            "Options": {
+                                "ShouldTriggerOnRepeat": false,
+                                "ShouldTriggerOnKeyUp": false,
+                                "ShouldTriggerOnKeyDown": true,
+                                "PreventAction": false,
+                                "AllowConflict": false
+                            }
+                        }
+                    ]
+                },
+                {
                     "SectionId": "layout",
                     "SectionName": "Layout",
                     "Settings": [

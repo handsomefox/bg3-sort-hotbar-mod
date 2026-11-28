@@ -29,6 +29,10 @@ To install by hand, put `HotbarSorter.pak` in `%LOCALAPPDATA%\Larian Studios\Bal
 3. Click **Sort current character** or **Sort all characters**. The button shows what it sorted.
 4. To put the slots back, click **Undo last sort**.
 
+## Sort with a hotkey
+
+Each action has a hotkey in the **Hotkeys** section of the mod's MCM page. The hotkeys are unbound until you set them. A hotkey shows its result in a short notification.
+
 If the hotbar looks unchanged after a sort, save and load that save.
 
 ## Sort order
@@ -62,6 +66,7 @@ The **Custom** bar holds your own arrangement, so the mod leaves it alone unless
 
 | Setting                 | Default                          | What it does                                                                                    |
 | ----------------------- | -------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Hotkeys                 | Unbound                          | One for each of Sort current character, Sort all characters, and Undo last sort.                |
 | Hotbar rows             | Auto                             | Auto reads each character's row count. Pick 2, 3, or 4 rows if the sorted hotbar looks shifted. |
 | Group spacing           | Start each group on a new column | Packing puts every group right after the previous one.                                          |
 | Multiclass spells       | By spell level                   | By class, then spell level, keeps each class's cantrips and spells together.                    |

@@ -3,6 +3,7 @@
 ## 0.1.0
 
 - First release. The Mod Configuration Menu gets **Sort current character**, **Sort all characters**, and **Undo last sort** buttons. Sort all characters includes companions and hirelings in camp.
+- Each action also has a hotkey, unbound by default. A hotkey shows its result in a short notification.
 - Sorts the Common, Class, Items, and Passives bars of the keyboard and mouse hotbar. The Custom bar is off by default.
 - Orders slots from the game's data: weapon attacks, weapon actions, common actions, class actions grouped by class and by the resource they spend, cantrips, spells by level and intent, racial actions, Illithid powers, feats, equipment, temporary actions, toggles, and items by kind and rarity.
 - Lays groups out on the hotbar grid so that each starts a new column while there is room, at any row count. Works with Better Hotbar 2.
