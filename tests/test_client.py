@@ -74,3 +74,17 @@ def test_hotkeys_are_unbound_by_default():
 def test_without_mcm_the_client_points_to_the_console(mod):
     mod.require("Client/Init.lua")
     assert "Use the console: !hbsort" in mod.printed()[-1]
+
+
+def sections_with_only_hotkeys(blueprint: dict) -> list[str]:
+    """MCM draws every section header but skips keybinding_v2 settings, which live on its hotkeys page."""
+    return [
+        section["SectionId"]
+        for tab in blueprint["Tabs"]
+        for section in tab["Sections"]
+        if all(s["Type"] == "keybinding_v2" for s in section["Settings"])
+    ]
+
+
+def test_no_section_shows_up_empty_on_the_mod_page():
+    assert sections_with_only_hotkeys(json.loads(BLUEPRINT.read_text(encoding="utf-8"))) == []

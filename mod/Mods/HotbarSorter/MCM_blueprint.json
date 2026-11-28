@@ -9,6 +9,7 @@
                 {
                     "SectionId": "sort",
                     "SectionName": "Sort",
+                    "SectionDescription": "Each action also has a hotkey, unbound by default. Set them on MCM's Configure hotkeys page, or with [Manage HS hotkeys] at the top of this page.",
                     "Settings": [
                         {
                             "Id": "sort_current",
@@ -36,13 +37,7 @@
                             "Options": {
                                 "Cooldown": 1
                             }
-                        }
-                    ]
-                },
-                {
-                    "SectionId": "hotkeys",
-                    "SectionName": "Hotkeys",
-                    "Settings": [
+                        },
                         {
                             "Id": "sort_current_hotkey",
                             "Name": "Sort current character",
