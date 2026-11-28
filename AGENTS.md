@@ -93,6 +93,7 @@ CI cannot run the game. After a change to sorting, the net channel, or the hotke
 2. Add a `## <version>` section at the top of `CHANGELOG.md`. The release notes come from it.
 3. Run `make check`, then commit.
 4. Tag the commit `v<version>` and push the tag. `.github/workflows/release.yml` checks the versions, runs the checks, builds the package, and publishes a GitHub release with `HotbarSorter.pak` and `HotbarSorter-v<version>.zip`.
+5. Download the release zip into `dist/` (`gh release download v<version> -D dist --clobber`) and upload it to the [Nexus Mods page](https://www.nexusmods.com/baldursgate3/mods/27039) with `uv run python tools/nexus.py upload`. It reads `NEXUS_API_KEY` from the environment or from `.env` (gitignored), and adds the zip as the page's main file. `tools/nexus.py check` shows what the API sees.
 
 A version below 1.0.0 is published as a GitHub pre-release.
 
