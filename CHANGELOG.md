@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The hotkeys no longer leave an empty Hotkeys section on the mod's page in the Mod Configuration Menu. MCM lists them on its own hotkeys page, and the Sort section now says where: Configure hotkeys, or [Manage HS hotkeys] at the top of the mod's page.
+
 ## 0.1.0
 
 - First release. The Mod Configuration Menu gets **Sort current character**, **Sort all characters**, and **Undo last sort** buttons. Sort all characters includes companions and hirelings in camp.

@@ -1,6 +1,6 @@
 [project]
 name = "bg3-hotbar-sorter"
-version = "0.1.0"
+version = "0.1.1"
 description = "Build, test and package tooling for the Hotbar Sorter Baldur's Gate 3 mod"
 readme = "README.md"
 requires-python = ">=3.12"
