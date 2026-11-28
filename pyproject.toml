@@ -1,0 +1,37 @@
+[project]
+name = "bg3-hotbar-sorter"
+version = "0.1.0"
+description = "Build, test and package tooling for the Hotbar Sorter Baldur's Gate 3 mod"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "lupa>=2.8",
+    "pytest>=9",
+    "pythonnet>=3.0.5",
+    "ruff>=0.17",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["conftest", "fixtures", "lslib", "pack"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests", "tools"]
+addopts = "-p no:cacheprovider"
+
+[tool.ty.environment]
+extra-paths = ["tests", "tools"]

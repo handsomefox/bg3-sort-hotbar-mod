@@ -1,0 +1,997 @@
+{
+  "ALCH_Solution_Elixir_Bloodlust": {
+    "ItemUseType": "Potion",
+    "ModifierList": "Object"
+  },
+  "ALCH_Solution_Grenade_Web": {
+    "ItemUseType": "Grenade",
+    "ModifierList": "Object",
+    "ObjectCategory": "Throwable"
+  },
+  "ALCH_Solution_Oil_Frost": {
+    "ItemUseType": "Potion",
+    "ModifierList": "Object"
+  },
+  "CONS_DRINK_Water_Bottle": {
+    "ItemUseType": "None",
+    "ModifierList": "Object",
+    "ObjectCategory": "Drink"
+  },
+  "Metamagic_Distant": {
+    "DisplayName": "h219cae0dg770ag436dgb361ga05e1696dcf1",
+    "ModifierList": "PassiveData",
+    "Properties": [
+      "IsToggled",
+      "ToggledDefaultAddToHotbar",
+      "MetaMagic"
+    ],
+    "ToggleGroup": "Metamagic"
+  },
+  "Metamagic_Quickened": {
+    "DisplayName": "h2a4fba9dg0b06g4e44ga7b4gbd11d93de433",
+    "ModifierList": "PassiveData",
+    "Properties": [
+      "IsToggled",
+      "ToggledDefaultAddToHotbar",
+      "MetaMagic"
+    ],
+    "ToggleGroup": "Metamagic"
+  },
+  "Metamagic_Twinned": {
+    "DisplayName": "h5d60809dg80a1g4f8bga419gfda0ae0a4a1b",
+    "ModifierList": "PassiveData",
+    "Properties": [
+      "IsToggled",
+      "ToggledDefaultAddToHotbar",
+      "MetaMagic"
+    ],
+    "ToggleGroup": "Metamagic"
+  },
+  "NonLethal": {
+    "DisplayName": "haa5dbcd2gaf52g4258g90d8g517922ac8294",
+    "ModifierList": "PassiveData",
+    "Properties": [
+      "IsToggled",
+      "ToggledDefaultAddToHotbar",
+      "ToggleForParty"
+    ],
+    "ToggleGroup": "NonLethal"
+  },
+  "OBJ_ArrowOfFire": {
+    "ItemUseType": "Arrow",
+    "ModifierList": "Object",
+    "ObjectCategory": "ArrowCommon"
+  },
+  "OBJ_Potion_Healing": {
+    "ItemUseType": "Potion",
+    "ModifierList": "Object",
+    "ObjectCategory": "PotionHealing"
+  },
+  "OBJ_Potion_Healing_Superior": {
+    "ItemUseType": "Potion",
+    "ModifierList": "Object",
+    "ObjectCategory": "PotionHealing"
+  },
+  "OBJ_Potion_Of_Speed": {
+    "ItemUseType": "Potion",
+    "ModifierList": "Object",
+    "ObjectCategory": "PotionUtility"
+  },
+  "OBJ_Scroll_Fireball": {
+    "ItemUseType": "Scroll",
+    "ModifierList": "Object",
+    "ObjectCategory": "MagicScroll_3"
+  },
+  "OBJ_Scroll_MagicMissile": {
+    "ItemUseType": "Scroll",
+    "ModifierList": "Object",
+    "ObjectCategory": "MagicScroll"
+  },
+  "Projectile_ChromaticOrb": {
+    "DisplayName": "hd64d5d0ag20a6g4d74g8676gc34ad9ae4185",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful",
+      "IsLinkedSpellContainer"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Damage"
+  },
+  "Projectile_EldritchBlast": {
+    "DisplayName": "h5b41e534gf582g4d6bgb33cg0608240f8ce3",
+    "Level": 0,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful",
+      "AddFallDamageOnLand",
+      "DisplayDamageModifiers"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Projectile_FireBolt": {
+    "DisplayName": "h7fddad46g70f6g4c7dg8109gab93722b0495",
+    "Level": 0,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Projectile_Fireball": {
+    "DisplayName": "h297f1716g8822g481fgb2bcg6c7a0f6f757c",
+    "Level": 3,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful",
+      "CanAreaDamageEvade"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:3",
+    "VerbalIntent": "Damage"
+  },
+  "Projectile_GuidingBolt": {
+    "DisplayName": "h790a8834g96c6g4b98g9669g8843e4c0eaa6",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasSomaticComponent",
+      "HasVerbalComponent",
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Damage"
+  },
+  "Projectile_Jump": {
+    "DisplayName": "hb328495dg22c0g4b5fga8ecg87dac26c826f",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsJump",
+      "AddFallDamageOnLand",
+      "HasHighGroundRangeExtension",
+      "IgnoreVisionBlock",
+      "Stealth",
+      "Invisible",
+      "CannotTargetCharacter",
+      "CannotTargetItems"
+    ],
+    "SpellType": "Projectile",
+    "UseCosts": "BonusActionPoint:1;Movement:3",
+    "VerbalIntent": "Utility"
+  },
+  "Projectile_MagicMissile": {
+    "DisplayName": "h6d2c0287g9bf5g447dgace4g112975feaa66",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Damage"
+  },
+  "Projectile_MainHandAttack": {
+    "DisplayName": "h81ed88e5gbedcg4e19g820ag3c711ffb0fc3",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsAttack",
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful",
+      "CanDualWield"
+    ],
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage",
+    "WeaponTypes": [
+      "Ammunition"
+    ]
+  },
+  "Projectile_OffhandAttack": {
+    "DisplayName": "h68d30360g0be4g4c36ga657geb25bdbb4daa",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful"
+    ],
+    "SpellType": "Projectile",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Damage",
+    "WeaponTypes": [
+      "Ammunition"
+    ]
+  },
+  "Projectile_PiercingShot": {
+    "Cooldown": "OncePerShortRest",
+    "DisplayName": "h0bdd92afge500g4484g820dgbb47db366fc3",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful",
+      "IsDefaultWeaponAction"
+    ],
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage",
+    "WeaponTypes": [
+      "Ammunition"
+    ]
+  },
+  "Projectile_RayOfFrost": {
+    "DisplayName": "hb948d03cg36b4g4428gbbbbg8f9de9ef46c0",
+    "Level": 0,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Projectile_ScorchingRay": {
+    "DisplayName": "h0b8ccf68g4ea7g4d92g9c77g6ab716600ab0",
+    "Level": 2,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "HasSomaticComponent",
+      "HasVerbalComponent",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Projectile",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:2",
+    "VerbalIntent": "Damage"
+  },
+  "Sharpshooter_AllIn": {
+    "DisplayName": "h2ed97e4fga2a5g4cc9ga79bg460f9da9c39c",
+    "ModifierList": "PassiveData",
+    "Properties": [
+      "IsToggled",
+      "ToggledDefaultAddToHotbar",
+      "ToggledDefaultOn",
+      "Highlighted"
+    ]
+  },
+  "Shout_ActionSurge": {
+    "Cooldown": "OncePerShortRest",
+    "DisplayName": "ha19696e1gf837g4665g86feg7e149abcfa12",
+    "ModifierList": "SpellData",
+    "SpellType": "Shout",
+    "VerbalIntent": "Buff"
+  },
+  "Shout_CreateSorceryPoints": {
+    "DisplayName": "h02c61e87g4e01g443agb4f1g3d95480552fc",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsLinkedSpellContainer"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Utility"
+  },
+  "Shout_CreateSpellSlot": {
+    "DisplayName": "hcd295291g7885g4073gae09ge965b053adee",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsLinkedSpellContainer"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1;SorceryPoint:2",
+    "VerbalIntent": "Utility"
+  },
+  "Shout_Dash": {
+    "DisplayName": "h624300d5g36aag4529gacffg2980741b1698",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IgnoreSilence",
+      "Stealth",
+      "Invisible",
+      "NoCameraMove"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Shout_Dash_CunningAction": {
+    "DisplayName": "hca05588dgfa78g469agaeaag31c022d47105",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IgnoreSilence",
+      "Stealth",
+      "Invisible",
+      "NoCameraMove"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Shout_Dash_StepOfTheWind": {
+    "DisplayName": "h1a94c127ga841g4d55g9c05g2b85ce506e91",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IgnoreSilence",
+      "Stealth",
+      "Invisible",
+      "NoCameraMove"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1;KiPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Shout_Disengage": {
+    "DisplayName": "hda935133g8b96g4a80g96c5g0e07b53cbf27",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "NoCameraMove"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Shout_Disengage_CunningAction": {
+    "DisplayName": "habbf694cg5362g4822g9948gbdb661c80b50",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "NoCameraMove"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Shout_DivineSense": {
+    "Cooldown": "OncePerShortRest",
+    "DisplayName": "h0b4a5a5eg640ag46f6ga23bg176a00faec23",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "UnavailableInDialogs"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Buff"
+  },
+  "Shout_HealingWord_Mass": {
+    "DisplayName": "hd9ac7d48g618fg4f1fgb558g291b65671ea1",
+    "Level": 3,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "IsSpell"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1;SpellSlotsGroup:1:1:3",
+    "VerbalIntent": "Healing"
+  },
+  "Shout_Hexblade_Bind": {
+    "DisplayName": "h5aeda919gc4c5g4e67g8965g45119417b95d",
+    "ModifierList": "SpellData",
+    "SpellType": "Shout",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Shout_Hide": {
+    "DisplayName": "h91ec86e6g082bg46dagb37dgc42e6d4e1925",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "Stealth",
+      "ImmediateCast",
+      "AllowMoveAndCast",
+      "Invisible",
+      "UnavailableInDialogs",
+      "CombatLogSetSingleLineRoll"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Buff"
+  },
+  "Shout_Hide_BonusAction": {
+    "DisplayName": "h9fe46a26gc140g4fbfgb3b3gf82fa9a95b94",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "Stealth",
+      "ImmediateCast",
+      "AllowMoveAndCast",
+      "Invisible",
+      "UnavailableInDialogs",
+      "CombatLogSetSingleLineRoll"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Buff"
+  },
+  "Shout_PatientDefense": {
+    "DisplayName": "h7b585b3agb04eg4319gb28cg3e756e4e08ab",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "Stealth",
+      "Invisible"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1;KiPoint:1",
+    "VerbalIntent": "Buff"
+  },
+  "Shout_Rage": {
+    "DisplayName": "hd0473bcfg9145g41d2gad13g8bc78ce6d718",
+    "ModifierList": "SpellData",
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1;Rage:1",
+    "VerbalIntent": "Buff"
+  },
+  "Shout_SecondWind": {
+    "Cooldown": "OncePerShortRest",
+    "DisplayName": "h9a3262d9g1cf8g40d2gae47ga2703e761c79",
+    "ModifierList": "SpellData",
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Healing"
+  },
+  "Shout_Shillelagh": {
+    "DisplayName": "h88189f48ga78cg4a13ga52fg9c789a31c49e",
+    "Level": 0,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "IsMelee",
+      "IsSpell",
+      "HasSomaticComponent"
+    ],
+    "SpellSchool": "Transmutation",
+    "SpellType": "Shout",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Buff",
+    "WeaponTypes": [
+      "Melee"
+    ]
+  },
+  "Shout_SteadyRangedCrossbow": {
+    "Cooldown": "OncePerShortRest",
+    "DisplayName": "ha07074c0gf103g42ffg8e82gf2e599cf32fd",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsDefaultWeaponAction"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "Movement:6",
+    "VerbalIntent": "Buff"
+  },
+  "Shout_WildShape": {
+    "DisplayName": "hde7c0e66g9526g4e3bgb10cg1f7f82300b96",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsLinkedSpellContainer"
+    ],
+    "SpellType": "Shout",
+    "UseCosts": "ActionPoint:1;WildShape:1",
+    "VerbalIntent": "Utility"
+  },
+  "Target_BardicInspiration": {
+    "DisplayName": "he811cf79gab9dg4fc3g908dg12f52b41e976",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1;BardicInspiration:1",
+    "VerbalIntent": "Buff"
+  },
+  "Target_Bless": {
+    "DisplayName": "h5e4879efge133g47eaga38bg2a15c73284f4",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "IsConcentration",
+      "IsSpell",
+      "IgnorePreviouslyPickedEntities"
+    ],
+    "SpellSchool": "Enchantment",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Buff"
+  },
+  "Target_ChillTouch": {
+    "DisplayName": "h9dd6c9edgef86g4aacg8d3dg172606a7be3f",
+    "Level": 0,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Necromancy",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Target_CloudOfDaggers": {
+    "DisplayName": "h4e235c8bg82bag4a54gbaceg361c36788ad3",
+    "Level": 2,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "HasHighGroundRangeExtension",
+      "IsConcentration",
+      "IsHarmful",
+      "CannotTargetItems"
+    ],
+    "SpellSchool": "Conjuration",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:2",
+    "VerbalIntent": "Damage"
+  },
+  "Target_CureWounds": {
+    "DisplayName": "h9ba64edbge50ag4346gaf0egae2bfd63c7ac",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "IsMelee"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Healing"
+  },
+  "Target_Dip": {
+    "DisplayName": "h23d28f36gcdebg489bga4f9g3ede90a86b0a",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "TargetClosestEqualGroundSurface",
+      "Stealth",
+      "Invisible"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Buff",
+    "WeaponTypes": [
+      "Dippable"
+    ]
+  },
+  "Target_FlurryOfBlows": {
+    "DisplayName": "h8314a48ag5f5dg464agb684g792054ad643d",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "IsHarmful",
+      "DisableBlood"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1;KiPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Target_Friends": {
+    "DisplayName": "h8f8a19a6gb008g490dgb644gb10fe05748fc",
+    "Level": 0,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasSomaticComponent",
+      "IsConcentration"
+    ],
+    "SpellSchool": "Enchantment",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Control"
+  },
+  "Target_GLO_DangerousBook_SpeakWithDead": {
+    "Cooldown": "OncePerRest",
+    "DisplayName": "hefd04a3eg7895g45bdg9d08gbc5e658725bc",
+    "Level": 3,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasVerbalComponent",
+      "HasSomaticComponent"
+    ],
+    "SpellSchool": "Necromancy",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Target_HealingWord": {
+    "DisplayName": "hb049d4afgac1cg4172gab68g5266b799b6f6",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "IsSpell",
+      "RangeIgnoreVerticalThreshold"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Healing"
+  },
+  "Target_Help": {
+    "DisplayName": "h236897e5g9d7ag4fc4gb65bgc6547744d690",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Target_Hex": {
+    "DisplayName": "heb47bc26gcd09g429cg97f6g21791a883edf",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "IsConcentration",
+      "IsSpell",
+      "IsLinkedSpellContainer",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Enchantment",
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1; SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Debuff"
+  },
+  "Target_HexbladesCurse": {
+    "Cooldown": "OncePerShortRest",
+    "DisplayName": "he67bdcf7ga2cdg44e2gad16g05b06c4d7357",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsHarmful"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Target_LayOnHands": {
+    "DisplayName": "h4afff1a2g3fd3g42a0g9584g4e4956b3e46d",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "HasSomaticComponent",
+      "IsLinkedSpellContainer"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1;LayOnHandsCharge:1",
+    "VerbalIntent": "Healing"
+  },
+  "Target_MainHandAttack": {
+    "DisplayName": "h87dd56ecg2a9ag45b0ga933g10795072c609",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsAttack",
+      "IsMelee",
+      "IsHarmful",
+      "CanDualWield"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage",
+    "WeaponTypes": [
+      "Melee"
+    ]
+  },
+  "Target_MenacingAttack": {
+    "DisplayName": "h1d9f969cg3a00g4692gb889g30308b8f0520",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "IsHarmful"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage",
+    "WeaponTypes": [
+      "Melee"
+    ]
+  },
+  "Target_MinorIllusion": {
+    "DisplayName": "h6d2db94cgbc70g4cdcgaf76gb7bd76bd0a8c",
+    "Level": 0,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasSomaticComponent",
+      "IsSpell",
+      "IgnoreSilence",
+      "Stealth",
+      "Invisible",
+      "CannotTargetCharacter",
+      "CannotTargetItems"
+    ],
+    "SpellSchool": "Illusion",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Target_MistyStep": {
+    "DisplayName": "h3b2b5d8agc531g4cb9g98b4g63c0e56320a9",
+    "Level": 2,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "IsSpell",
+      "HasHighGroundRangeExtension",
+      "RangeIgnoreVerticalThreshold"
+    ],
+    "SpellSchool": "Conjuration",
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1;SpellSlotsGroup:1:1:2",
+    "VerbalIntent": "Utility"
+  },
+  "Target_OffhandAttack": {
+    "DisplayName": "h3b04f82ag28deg481agb077gaacc255f4caf",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "IsHarmful"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Damage",
+    "WeaponTypes": [
+      "Melee"
+    ]
+  },
+  "Target_Shove": {
+    "DisplayName": "h566b606eg4e52g452eg9313g703c8f77a44b",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "AddFallDamageOnLand",
+      "IsHarmful",
+      "CombatLogSetSingleLineRoll"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "BonusActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Target_Sleep": {
+    "DisplayName": "h95c2ff11g3ad2g42f4gb44dg7781a86101dc",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "HasHighGroundRangeExtension",
+      "IsHarmful",
+      "RangeIgnoreVerticalThreshold",
+      "IgnorePreviouslyPickedEntities"
+    ],
+    "SpellSchool": "Enchantment",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Control"
+  },
+  "Target_Smite_Divine": {
+    "DisplayName": "h940c3156gad0fg4a92g8573gff26b0472ef2",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "IsHarmful"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage",
+    "WeaponTypes": [
+      "Melee"
+    ]
+  },
+  "Target_SpeakWithDead_FreeRecast": {
+    "DisplayName": "h9af950c9g4829g4303g9593gf18f01c2e32b",
+    "Level": 3,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "Temporary"
+    ],
+    "SpellSchool": "Necromancy",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Target_StunningStrike": {
+    "DisplayName": "h5decdf3dgf82cg42b6gb6dega2294e952dd0",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "IsHarmful"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Control",
+    "WeaponTypes": [
+      "Melee"
+    ]
+  },
+  "Target_TAD_MindSanctuary": {
+    "Cooldown": "OncePerRest",
+    "DisplayName": "h3557fe72g2249g4b24ga497gb05417249e82",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsHarmful",
+      "DisableBlood"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Buff"
+  },
+  "Target_Topple": {
+    "Cooldown": "OncePerShortRest",
+    "DisplayName": "h66842f7dg459cg428ega015g73ace0595be7",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "IsHarmful",
+      "DisableBlood"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Control",
+    "WeaponTypes": [
+      "Melee"
+    ]
+  },
+  "Target_TripAttack": {
+    "DisplayName": "h5d685c2agb760g4ce6g81bfg424051f8bd14",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsMelee",
+      "IsHarmful"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage",
+    "WeaponTypes": [
+      "Melee"
+    ]
+  },
+  "Target_UnarmedAttack": {
+    "DisplayName": "hca5ca0e1g2bd1g4977g8766g3cd014581c7f",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsAttack",
+      "IsMelee",
+      "IsHarmful",
+      "DisableBlood"
+    ],
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Target_ViciousMockery": {
+    "DisplayName": "h0455dad7gaff9g4f23g9f7eg85a1c4ce240c",
+    "Level": 0,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "IsSpell",
+      "HasVerbalComponent",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Enchantment",
+    "SpellType": "Target",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Throw_ImprovisedWeapon": {
+    "DisplayName": "h6780f2b9gdcbdg411bgb6dcgbad947295dba",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "InventorySelection",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful",
+      "IgnoreSilence",
+      "IgnoreVisionBlock",
+      "AddFallDamageOnLand",
+      "PickupEntityAndMove",
+      "AbortOnSecondarySpellRollFail",
+      "CombatLogSetSingleLineRoll"
+    ],
+    "SpellType": "Throw",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Damage"
+  },
+  "Throw_Throw": {
+    "DisplayName": "he979ae26gea8ag4a0ega117g0405aba2f4ea",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "InventorySelection",
+      "RangeIgnoreVerticalThreshold",
+      "IsHarmful",
+      "HasHighGroundRangeExtension",
+      "IgnoreSilence",
+      "IgnoreVisionBlock",
+      "AddFallDamageOnLand",
+      "AbortOnSecondarySpellRollFail",
+      "CombatLogSetSingleLineRoll"
+    ],
+    "SpellType": "Throw",
+    "UseCosts": "ActionPoint:1",
+    "VerbalIntent": "Utility"
+  },
+  "Zone_BreathWeapon_Cold": {
+    "Cooldown": "OncePerShortRest",
+    "DisplayName": "hd6876f54g0aceg44f7gb092g03dc2670141f",
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "CanAreaDamageEvade"
+    ],
+    "SpellType": "Zone",
+    "UseCosts": "ActionPoint:1"
+  },
+  "Zone_Thunderwave": {
+    "DisplayName": "h40c21f52g0271g4082g8742gba105f44c91d",
+    "Level": 1,
+    "ModifierList": "SpellData",
+    "SpellFlags": [
+      "HasVerbalComponent",
+      "HasSomaticComponent",
+      "IsSpell",
+      "AddFallDamageOnLand",
+      "IsHarmful"
+    ],
+    "SpellSchool": "Evocation",
+    "SpellType": "Zone",
+    "UseCosts": "ActionPoint:1;SpellSlotsGroup:1:1:1",
+    "VerbalIntent": "Damage"
+  }
+}

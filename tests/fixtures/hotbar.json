@@ -1,0 +1,923 @@
+{
+  "ActiveContainer": "DefaultBarContainer",
+  "Containers": {
+    "DefaultBarContainer": [
+      {
+        "Controller": 0,
+        "Elements": [
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 0,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Shout_Hide",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 1,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Projectile_Jump",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 2,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_MainHandAttack",
+              "SourceType": "WeaponSpell"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 3,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_Topple",
+              "SourceType": "Boost"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 4,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Throw_Throw",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 5,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_Dip",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 6,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Shout_SteadyRangedCrossbow",
+              "SourceType": "Boost"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 7,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Projectile_MainHandAttack",
+              "SourceType": "WeaponSpell"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 8,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Throw_ImprovisedWeapon",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 9,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_Shove",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 10,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Projectile_PiercingShot",
+              "SourceType": "Boost"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 12,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Shout_Dash",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 15,
+            "SpellId": {
+              "ProgressionSource": "dff74c31-2ddc-4270-9615-01a1438ee61c",
+              "Prototype": "Zone_BreathWeapon_Cold",
+              "SourceType": "ProgressionRace"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 16,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_Help",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 18,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_GLO_DangerousBook_SpeakWithDead",
+              "SourceType": "Osiris"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 20,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Shout_Disengage",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 22,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_SpeakWithDead_FreeRecast",
+              "SourceType": "Boost"
+            }
+          },
+          {
+            "Item": "item-1",
+            "Passive": "",
+            "Slot": 24,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          }
+        ],
+        "Height": 4,
+        "Index": 0,
+        "Width": 7
+      },
+      {
+        "Controller": 0,
+        "Elements": [
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 0,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Target_Friends",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 1,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_ScorchingRay",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 2,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Target_MinorIllusion",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 3,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_FireBolt",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 4,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Shout_CreateSpellSlot",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 5,
+            "SpellId": {
+              "ProgressionSource": "36286b0a-26f9-4b4e-9311-fd1404301d20",
+              "Prototype": "Target_Sleep",
+              "SourceType": "ProgressionSubClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 6,
+            "SpellId": {
+              "ProgressionSource": "8fb57960-eb92-48f5-b99d-ab36519e4d4f",
+              "Prototype": "Target_Hex",
+              "SourceType": "ProgressionSubClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 7,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_RayOfFrost",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 8,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Shout_CreateSorceryPoints",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 9,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Target_CloudOfDaggers",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 11,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_ChromaticOrb",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Distant",
+            "Slot": 12,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 15,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_MagicMissile",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Twinned",
+            "Slot": 16,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 19,
+            "SpellId": {
+              "ProgressionSource": "b4225a4b-4bbe-4d97-9e3c-4719dbd1487c",
+              "Prototype": "Projectile_EldritchBlast",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 20,
+            "SpellId": {
+              "ProgressionSource": "8fb57960-eb92-48f5-b99d-ab36519e4d4f",
+              "Prototype": "Target_HexbladesCurse",
+              "SourceType": "ProgressionSubClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 23,
+            "SpellId": {
+              "ProgressionSource": "b4225a4b-4bbe-4d97-9e3c-4719dbd1487c",
+              "Prototype": "Target_ChillTouch",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 24,
+            "SpellId": {
+              "ProgressionSource": "8fb57960-eb92-48f5-b99d-ab36519e4d4f",
+              "Prototype": "Shout_Hexblade_Bind",
+              "SourceType": "ProgressionSubClass"
+            }
+          }
+        ],
+        "Height": 4,
+        "Index": 1,
+        "Width": 8
+      },
+      {
+        "Controller": 0,
+        "Elements": [],
+        "Height": 4,
+        "Index": 2,
+        "Width": 8
+      },
+      {
+        "Controller": 0,
+        "Elements": [
+          {
+            "Item": null,
+            "Passive": "NonLethal",
+            "Slot": 0,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Distant",
+            "Slot": 1,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Twinned",
+            "Slot": 2,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          }
+        ],
+        "Height": 4,
+        "Index": 3,
+        "Width": 9
+      },
+      {
+        "Controller": 0,
+        "Elements": [
+          {
+            "Item": null,
+            "Passive": "Metamagic_Distant",
+            "Slot": 0,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Twinned",
+            "Slot": 1,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Quickened",
+            "Slot": 2,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 3,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_SpeakWithDead_FreeRecast",
+              "SourceType": "Boost"
+            }
+          }
+        ],
+        "Height": 4,
+        "Index": 4,
+        "Width": 2
+      },
+      {
+        "Controller": 0,
+        "Elements": [],
+        "Height": 4,
+        "Index": 5,
+        "Width": 16
+      },
+      {
+        "Controller": 1,
+        "Elements": [
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 0,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Projectile_Jump",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 1,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Throw_Throw",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 2,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_Shove",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 3,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_Dip",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 4,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Throw_ImprovisedWeapon",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 5,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Shout_Dash",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 6,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Shout_Hide",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 7,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Shout_Disengage",
+              "SourceType": "SpellSet"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 8,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_Help",
+              "SourceType": "SpellSet"
+            }
+          }
+        ],
+        "Height": 1,
+        "Index": 0,
+        "Width": 12
+      },
+      {
+        "Controller": 1,
+        "Elements": [
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 0,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_MainHandAttack",
+              "SourceType": "WeaponSpell"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "NonLethal",
+            "Slot": 1,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 2,
+            "SpellId": {
+              "ProgressionSource": "36286b0a-26f9-4b4e-9311-fd1404301d20",
+              "Prototype": "Target_Sleep",
+              "SourceType": "ProgressionSubClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 3,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Shout_SteadyRangedCrossbow",
+              "SourceType": "Boost"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 4,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_MagicMissile",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 5,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Target_Friends",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 6,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Target_MinorIllusion",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 7,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_RayOfFrost",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 8,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_FireBolt",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 9,
+            "SpellId": {
+              "ProgressionSource": "dff74c31-2ddc-4270-9615-01a1438ee61c",
+              "Prototype": "Zone_BreathWeapon_Cold",
+              "SourceType": "ProgressionRace"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 10,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Projectile_MainHandAttack",
+              "SourceType": "WeaponSpell"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 11,
+            "SpellId": {
+              "ProgressionSource": "b4225a4b-4bbe-4d97-9e3c-4719dbd1487c",
+              "Prototype": "Target_ChillTouch",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 12,
+            "SpellId": {
+              "ProgressionSource": "8fb57960-eb92-48f5-b99d-ab36519e4d4f",
+              "Prototype": "Shout_Hexblade_Bind",
+              "SourceType": "ProgressionSubClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 13,
+            "SpellId": {
+              "ProgressionSource": "b4225a4b-4bbe-4d97-9e3c-4719dbd1487c",
+              "Prototype": "Projectile_EldritchBlast",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 14,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_ChromaticOrb",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 15,
+            "SpellId": {
+              "ProgressionSource": "8fb57960-eb92-48f5-b99d-ab36519e4d4f",
+              "Prototype": "Target_HexbladesCurse",
+              "SourceType": "ProgressionSubClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 16,
+            "SpellId": {
+              "ProgressionSource": "8fb57960-eb92-48f5-b99d-ab36519e4d4f",
+              "Prototype": "Target_Hex",
+              "SourceType": "ProgressionSubClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 17,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_Topple",
+              "SourceType": "Boost"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Distant",
+            "Slot": 18,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Twinned",
+            "Slot": 19,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 20,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Shout_CreateSorceryPoints",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 21,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Shout_CreateSpellSlot",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 22,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_GLO_DangerousBook_SpeakWithDead",
+              "SourceType": "Osiris"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 23,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Projectile_ScorchingRay",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "Metamagic_Quickened",
+            "Slot": 24,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 25,
+            "SpellId": {
+              "ProgressionSource": "784001e2-c96d-4153-beb6-2adbef5abc92",
+              "Prototype": "Target_CloudOfDaggers",
+              "SourceType": "ProgressionClass"
+            }
+          },
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 26,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Projectile_PiercingShot",
+              "SourceType": "Boost"
+            }
+          }
+        ],
+        "Height": 1,
+        "Index": 1,
+        "Width": 12
+      },
+      {
+        "Controller": 1,
+        "Elements": [],
+        "Height": 1,
+        "Index": 2,
+        "Width": 12
+      },
+      {
+        "Controller": 1,
+        "Elements": [],
+        "Height": 1,
+        "Index": 3,
+        "Width": 12
+      },
+      {
+        "Controller": 1,
+        "Elements": [
+          {
+            "Item": null,
+            "Passive": "",
+            "Slot": 0,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "Target_SpeakWithDead_FreeRecast",
+              "SourceType": "Boost"
+            }
+          }
+        ],
+        "Height": 1,
+        "Index": 4,
+        "Width": 12
+      },
+      {
+        "Controller": 2,
+        "Elements": [
+          {
+            "Item": "item-2",
+            "Passive": "",
+            "Slot": 0,
+            "SpellId": {
+              "ProgressionSource": "00000000-0000-0000-0000-000000000000",
+              "Prototype": "",
+              "SourceType": "Sentinel"
+            }
+          }
+        ],
+        "Height": 2,
+        "Index": 7,
+        "Width": 8
+      },
+      {
+        "Controller": 2,
+        "Elements": [],
+        "Height": 2,
+        "Index": 8,
+        "Width": 8
+      },
+      {
+        "Controller": 2,
+        "Elements": [],
+        "Height": 2,
+        "Index": 9,
+        "Width": 8
+      }
+    ]
+  }
+}

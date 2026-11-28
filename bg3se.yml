@@ -1,0 +1,15 @@
+# Globals the Script Extender provides to mod scripts. MCM injects its table into mods that load after
+# it. The game runs Lua 5.4, but the selene release build only parses Lua 5.1, so the base is lua51 and
+# the mod avoids 5.2+ syntax such as bitwise operators.
+---
+base: lua51
+name: bg3se
+globals:
+  Ext:
+    any: true
+  Osi:
+    any: true
+  MCM:
+    any: true
+  ModuleUUID:
+    property: read-only
